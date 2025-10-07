@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#00A3FF</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#000000</color>
+    <!-- Add other color resources as needed -->
+
+    <color name="black">#202020</color>
+    <color name="dark">#9E9E9E</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_blue">#071AC6</color>
+    <color name="invisible">#9F1B1FFA</color>
+    <color name="bg_signin">#78D7FF</color>
+    <color name="blue">#00A3FF</color>
+    <color name="bg_screen">#FCF8F8F8</color>
+    <color name="walang_kulay">#00F8F8F8</color>
+    <color name="red">#FF0101</color>
+
+
+</resources>

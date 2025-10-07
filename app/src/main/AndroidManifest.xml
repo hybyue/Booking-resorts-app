@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:largeHeap="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Volta_lang"
+        tools:targetApi="31">
+        <activity
+            android:name=".User.BookHistory"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.BookHistory"
+            android:exported="false" />
+        <activity
+            android:name=".User.Notification"
+            android:exported="false" />
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".Admin.AcceptedOrder"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.InboxAdmin"
+            android:exported="false" />
+        <activity
+            android:name=".Admin.AdminInbox"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".User.SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".Admin.UserInfoActivity"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".Admin.AcceptOrderActivity"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".Admin.ProfileAdmin"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".User.RequestBook"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".User.ViewDetails"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".User.InboxActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".User.BookingActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".User.LocationActivity"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".Admin.HomeActivity"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".User.Profile"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".Login.RegisterActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Base.Theme.Volta_lang"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name=".Login.LoginActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Base.Theme.Volta_lang"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name=".User.MainActivity"
+            android:exported="false"
+            android:theme="@style/Base.Theme.Volta_lang" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Base.Theme.Volta_lang">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.paypal.android.sdk.payments.PaymentActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+    </application>
+
+</manifest>
